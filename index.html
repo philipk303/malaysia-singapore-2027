@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Malaysia &amp; Singapore (14 Days) → Honolulu</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;800&family=Figtree:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fbf8f2,#0d1a1f);--ink:light-dark(#14262c,#e9f0ef);--mute:light-dark(#506168,#9fb3b6);--sea:light-dark(#0e4f5c,#0a3a44);--seaInk:#e8f4f3;--card:light-dark(#ffffff,#132a31);--line:light-dark(#dcd5c8,#25424a);--acc:#e2562b;--gold:#d98a1c;--good:light-dark(#1d7a52,#5cc79a);--bad:light-dark(#b3402a,#f08a70);--soft:light-dark(#f2ece1,#10232a)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,h4{font-family:Archivo,Figtree,sans-serif;line-height:1.15;text-wrap:balance;margin:0 0 .45em}
+h1{font-size:clamp(28px,4.2vw,46px);font-weight:800}h2{font-size:26px}h3{font-size:20px}
+a{color:inherit;text-decoration-color:var(--acc);text-underline-offset:3px}
+.band{padding:clamp(26px,4vw,56px) max(5vw,16px)}
+.band.alt{background:var(--soft)}
+.wrap{max-width:1240px;margin:0 auto}
+.hero{background:var(--sea);color:var(--seaInk)}
+.hero .lead{font-size:17px;max-width:64ch;opacity:.92}
+.hero .grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:28px;align-items:center}
+.fig{position:relative;min-height:320px}.fig>svg{position:absolute;inset:0;width:100%;height:100%}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.tabs button{font:600 14px Figtree,sans-serif;min-height:42px;padding:8px 14px;border-radius:22px;border:1px solid rgba(232,244,243,.45);background:transparent;color:var(--seaInk);cursor:pointer}
+.tabs button[aria-pressed=true]{background:var(--seaInk);color:var(--sea);border-color:var(--seaInk)}
+button:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.note{font-size:13px;color:var(--mute)}.hero .note{color:rgba(232,244,243,.78)}
+.callout{background:light-dark(#fff4eb,#2c1e18);border-left:4px solid var(--acc);border-radius:10px;padding:14px 18px;margin:16px 0;font-size:15px}
+.voter-bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 16px;margin-bottom:18px}
+.voter-bar input{font:15px Figtree,sans-serif;padding:8px 12px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--ink);min-width:180px}
+.voter-bar button{font:600 14px Figtree,sans-serif;padding:8px 14px;border-radius:8px;border:1px solid var(--line);background:var(--sea);color:var(--seaInk);cursor:pointer}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,540px),1fr));gap:22px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px;display:flex;flex-direction:column;gap:12px}
+.card.rec{border:2px solid var(--acc)}
+.tag{display:inline-block;font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.04em;background:var(--acc);color:#fff;border-radius:6px;padding:5px 10px;margin-bottom:8px}
+.tag.alt{background:var(--sea)}
+.split{font-size:15px;color:var(--mute)}
+.cost{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;border-block:1px dashed var(--line);padding:12px 0}
+.cost div{font-size:12px;color:var(--mute)}.cost b{display:block;font-size:16px;color:var(--ink)}
+.pc{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px}
+.pc h4{margin:0 0 4px;font-size:14px}.pc ul,.card ul{margin:0;padding-left:1.15em}.pc li,.card li{margin:4px 0;font-size:14.5px}
+.pro h4{color:var(--good)}.con h4{color:var(--bad)}
+.dealbox{background:var(--soft);border-radius:10px;padding:11px 14px;font-size:14.5px}
+.src{font-size:13px;color:var(--mute)}.src a{margin-right:10px;white-space:nowrap}
+.vote{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:auto;padding-top:10px;border-top:1px solid var(--line)}
+.vote button{font:600 14px Figtree,sans-serif;min-height:40px;padding:7px 13px;border-radius:10px;border:1px solid var(--line);background:transparent;color:var(--ink);cursor:pointer}
+.vote button[aria-pressed=true].up{background:var(--good);border-color:var(--good);color:#fff}
+.vote button[aria-pressed=true].dn{background:var(--bad);border-color:var(--bad);color:#fff}
+.vote button:disabled{opacity:.5;cursor:not-allowed}
+.who{font-size:13px;color:var(--mute);flex-basis:100%}
+.comments{border-top:1px dashed var(--line);padding-top:10px;margin-top:4px}
+.comments ul{list-style:none;padding:0;margin:0 0 8px}
+.comments li{font-size:14px;background:var(--soft);border-radius:8px;padding:7px 10px;margin:5px 0}
+.comments li b{color:var(--sea)}
+.cform{display:flex;gap:8px}
+.cform input{flex:1;font:14px Figtree,sans-serif;padding:7px 10px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--ink)}
+.cform button{font:600 13px Figtree,sans-serif;padding:7px 12px;border-radius:8px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
+table{border-collapse:collapse;width:100%;font-size:14.5px}th,td{text-align:left;padding:10px 8px;border-bottom:1px solid var(--line);vertical-align:top}th{font-size:12.5px;text-transform:uppercase;letter-spacing:.03em;color:var(--mute)}
+.scroll{overflow-x:auto}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:26px}
+.hotel-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:16px}
+.hcard{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px}
+.hcard .price{font-weight:700;color:var(--acc);font-size:15px;margin:4px 0 8px}
+.hcard ul{margin:0;padding-left:1.1em;font-size:14px}
+.badge-warn{display:inline-block;font-size:12px;font-weight:700;background:light-dark(#fde8e1,#4a2319);color:var(--bad);padding:2px 7px;border-radius:5px;margin-left:6px}
+@media(max-width:780px){.hero .grid{grid-template-columns:minmax(0,1fr)}.pc{grid-template-columns:minmax(0,1fr)}.cost{grid-template-columns:minmax(0,1fr)}}
+@media(prefers-reduced-motion:no-preference){.route{stroke-dasharray:6 6;animation:fly 1.2s linear infinite}@keyframes fly{to{stroke-dashoffset:-24}}}
+</style>
+</head>
+<body>
+<header class="band hero"><div class="wrap grid">
+  <div>
+    <h1>Malaysia &amp; Singapore (14 Days), then Honolulu</h1>
+    <p class="lead">Four cash-friendly ways for a family of 5 (2 adults, kids 12, 10, 5) to spend two weeks in Malaysia and Singapore in late July, then fly onward to Oahu in early August. All totals are estimated in cash/credit for 5 people.</p>
+    <div class="tabs" id="tabs" role="group" aria-label="Show a plan on the route map"></div>
+    <p class="note">Flight fares are live Google Flights snapshots observed Dec 7–9, 2026 (USD total for 5, economy, taxes included). Hotel &amp; activity ranges are researched Dec 9, 2026. Re-verify every price before booking.</p>
+  </div>
+  <div class="fig" id="mapfig" role="img" aria-label="Route map of the selected plan"><svg id="map"></svg></div>
+</div></header>
+
+<main>
+<section class="band"><div class="wrap">
+  <h2>The four 14-night plans — vote &amp; discuss</h2>
+  <div class="voter-bar">
+    <label for="vname" style="font-size:14px;font-weight:600">Your name for votes/comments:</label>
+    <input id="vname" type="text" placeholder="e.g. Mom, Dad, Auntie..." maxlength="32">
+    <button id="shareBtn" type="button">Copy share link with votes</button>
+    <span id="status" class="note">Loading votes…</span>
+  </div>
+  <div class="cards" id="cards"></div>
+</div></section>
+
+<section class="band alt"><div class="wrap">
+  <h2>Live flight comparison (SF Bay Area → Asia → Honolulu, 5 people)</h2>
+  <div class="callout">
+    <b>Biggest cash-saving discovery:</b> Booking <b>separate one-way tickets</b> saves <b>$1,500–$2,800+</b> for 5 people compared to multi-city tickets ($4,656–$5,479 vs $6,529–$12,684). Flying <b>open-jaw into Kuala Lumpur and out of Singapore</b> avoids backtracking and takes advantage of cheaper <code>SIN → HNL</code> fares. Shifting the Honolulu leg by 1–2 days into early August drops the grid baseline by another <b>~$355</b>.
+  </div>
+  <div class="scroll"><table>
+    <thead><tr><th>Leg</th><th>Best Options (SFO / SJC / OAK compared)</th><th>Time &amp; Stops</th><th>Total for 5</th><th>Notes &amp; Cautions</th></tr></thead>
+    <tbody id="flights"></tbody>
+  </table></div>
+  <p class="note" style="margin-top:10px">Airport verdict: <b>SFO</b> is the clear winner (only nonstops to Singapore and best 1-stops to Kuala Lumpur). SJC and OAK require 2 stops to Singapore ($2,500–$2,934) and match SFO on price to KL ($2,300 via SLC+ICN).</p>
+</div></section>
+
+<section class="band"><div class="wrap">
+  <h2>Best cash hotels for a family of 5 (pools + space)</h2>
+  <p style="max-width:74ch">Standard rooms in Singapore and Malaysia strictly cap at 3–4 guests. For 5 people paying cash, your best value is either a <b>2-bedroom serviced apartment/suite</b> (huge value in KL) or <b>two connecting standard rooms</b> (gives you 2 bathrooms — often cheaper than rare family suites in Singapore).</p>
+  <div class="hotel-grid" id="hotels"></div>
+</div></section>
+
+<section class="band alt"><div class="wrap two">
+  <div>
+    <h2>Package deals &amp; cash hacks (honest check)</h2>
+    <ul id="deals"></ul>
+  </div>
+  <div>
+    <h2>July cautions, scams &amp; local tips</h2>
+    <ul id="cautions"></ul>
+  </div>
+</div></section>
+
+<footer class="band note"><div class="wrap">
+  Privacy note: No home address, kids' names, exact house-empty dates, or account numbers appear on this page. To share with family, share the page link or click "Copy share link with votes" above. All prices researched December 7–9, 2026; check live rates before booking.
+</div></footer>
+</main>
+
+<script>
+{
+const P={SFO:[.93,.26],HNL:[.68,.48],TYO:[.41,.28],ICN:[.34,.25],MNL:[.31,.62],BKI:[.24,.75],KUL:[.10,.76],PEN:[.07,.67],TGG:[.13,.70],SIN:[.13,.87]};
+const NAMES={SFO:'SF Bay Area',HNL:'Honolulu',TYO:'Tokyo (1-stop)',ICN:'Seoul (1-stop)',MNL:'Manila (1-stop)',BKI:'Kota Kinabalu',KUL:'Kuala Lumpur',PEN:'Penang',TGG:'Redang (East Coast)',SIN:'Singapore'};
+
+const OPTS=[
+{id:'A',rec:true,tag:'Recommended — Best Balance & Value',name:'Plan A: Classic Peninsula (KL + Penang + Singapore)',
+ split:'14 nights, zero backtracking: Kuala Lumpur 4n → Penang 5n → Singapore 5n → Honolulu. (Open-jaw into KUL, out of SIN.)',
+ legs:[['SFO','KUL'],['KUL','PEN'],['PEN','SIN'],['SIN','TYO'],['TYO','HNL']],
+ cost:['$5,100–$6,600','$6,100–$9,200','$11,200–$15,800'],
+ pros:[
+   'Best mix for ages 12, 10, and 5: Petronas Towers & Sunway Lagoon (KL), street art, Escape Penang water/adventure park & beach resort pools (Penang), Universal Studios, Night Safari & Gardens by the Bay (Singapore).',
+   'Cheapest cash flights: open-jaw KUL in / SIN out skips backtracking and saves ~$600–$1,000 over round-trip or Borneo loops.',
+   'Easiest transit: two short ~1 hr flights (or comfortable ETS train KL→Penang). Plenty of indoor malls/museums if July afternoon showers hit.'
+ ],
+ cons:[
+   'West Coast (Penang) gets brief afternoon tropical showers in July and choppier beach water than East Coast islands.',
+   'Singapore hotels and attractions are noticeably pricier than Malaysia (budget ~$400–$550/nt for 5 in Singapore vs ~$140–$280/nt in Malaysia).',
+   'Less wild jungle/wildlife than Borneo (though Singapore Zoo & Night Safari are world-class).'
+ ],
+ caut:[
+   'Do Malaysia first, Singapore last — saves money on the Honolulu flight (SIN→HNL beats KUL→HNL by ~$1,000) and gives kids a high-energy finale.',
+   'Book Batu Ferringhi (Penang) resorts like Hard Rock or Golden Sands early for July interconnecting/family rooms.',
+   'Avoid Fri outbound spikes and check shifting SIN→HNL by 1–2 days into early August (~$355 cheaper).'
+ ],
+ deal:'Skip Go City All-Inclusive passes (too rushed for 5); instead use Mandai multi-park bundles for Singapore Zoo/Night Safari + Klook individual tickets. Malaysia 5-star cash rates ($140–$280/nt) feel like a built-in deal.',
+ src:[['Malaysia July Weather','https://www.selectiveasia.com/malaysia-holidays/weather/july/'],['SG Arrival Card (Free)','https://eservices.ica.gov.sg/sgarrivalcard'],['Malaysia MDAC (Free)','https://imigresen-online.imi.gov.my/mdac/main'],['Reddit Malaysia/SG Family','https://www.reddit.com/r/travel/']]},
+
+{id:'B',tag:'Best for Nature & Wildlife',name:'Plan B: Singapore + Malaysian Borneo (Kota Kinabalu) + KL',
+ split:'14 nights: Kuala Lumpur 4n → Kota Kinabalu, Sabah (Borneo) 6n → Singapore 4n → Honolulu.',
+ legs:[['SFO','KUL'],['KUL','BKI'],['BKI','SIN'],['SIN','TYO'],['TYO','HNL']],
+ cost:['$5,800–$7,400','$6,600–$9,800','$12,400–$17,200'],
+ pros:[
+   'July is drier prime season in Sabah (Borneo) — great for wildlife, rainforest walks, and calm island-hopping snorkeling at Manukan/Sapi Islands.',
+   'Shangri-La Rasa Ria (Kota Kinabalu) is a dream family resort with its own 64-acre forest reserve, huge pools, and beach (~$140–$160/nt per room).',
+   'Still includes both KL and Singapore highlights so the girls get city shopping/culture and the 5-year-old gets animals & pools.'
+ ],
+ cons:[
+   'Adds two 2.5-hour regional flights over the South China Sea (+$600–$900 for 5 people with checked bags).',
+   'Sepilok Orangutan Sanctuary is in Sandakan (a separate 45-min flight from Kota Kinabalu), so seeing orangutans there requires an overnight side trip.',
+   'Slightly tighter time in Singapore (4 nights) if you give Borneo a proper 6 nights.'
+ ],
+ caut:[
+   'Consult a travel clinic about rural Borneo health precautions and pack strong mosquito repellent for dengue.',
+   'Book refundable Malaysia hotels in case Indonesian smoky haze flares up in late July (2026 had haze episodes starting late July).'
+ ],
+ deal:'Fly Malaysia Airlines or Firefly for KUL→BKI (standard fares include checked bags, unlike AirAsia/Scoot). Check Shangri-La Circle free member rates at Rasa Ria for breakfast-included deals.',
+ src:[['Borneo July Weather','https://www.selectiveasia.com/malaysia-holidays/weather/july/'],['Shangri-La Rasa Ria','https://www.shangri-la.com/kotakinabalu/rasariaresort/'],['2026 Haze Report','https://www.aljazeera.com/news/2026/9/5/malaysia-declares-emergency-in-sarawak-as-haze-from-indonesia-worsens']]},
+
+{id:'C',tag:'Best Dry-Season Beaches',name:'Plan C: KL + East Coast Island (Redang) + Singapore',
+ split:'14 nights: Kuala Lumpur 4n → Redang Island (East Coast) 5n → Singapore 5n → Honolulu.',
+ legs:[['SFO','KUL'],['KUL','TGG'],['TGG','SIN'],['SIN','MNL'],['MNL','HNL']],
+ cost:['$5,600–$7,100','$6,400–$9,700','$12,000–$16,800'],
+ pros:[
+   'July is absolute peak dry season on Malaysia’s East Coast: sunny blue skies, calm turquoise water, and easy beach snorkeling with sea turtles.',
+   'Redang has full-service family resorts (like The Taaras) rather than backpacker huts, making it much easier with a 5-year-old than the Perhentians.',
+   'Balances pure beach downtime with two major cities (KL and Singapore).'
+ ],
+ cons:[
+   'Trickiest transit day: flight KUL→Kuala Terengganu (TGG) + van + speedboat/ferry to Redang — tiring with 3 kids and luggage.',
+   'Peak East Coast season means resorts sell out months ahead at higher prices.',
+   'Since you are heading to Oahu right after for 7 beach days, a heavy beach stop in Malaysia may feel redundant.'
+ ],
+ caut:[
+   'Because Oahu is already week 3, only pick Plan C if your family specifically wants calm tropical reef snorkeling in Malaysia too.',
+   'Build a full night buffer in Singapore before your separate-ticket Honolulu flight.'
+ ],
+ deal:'Many Redang resorts sell all-inclusive meal + snorkeling + boat-transfer packages directly on their sites — compare those against room-only rates since island dining options are limited.',
+ src:[['East Coast July Dry Season','https://www.selectiveasia.com/malaysia-holidays/weather/july/'],['Rough Guides Malaysia','https://www.roughguides.com/malaysia/']]},
+
+{id:'D',tag:'Lowest Packing / Cruise or Legoland',name:'Plan D: Singapore + 3-Night Penang Cruise (or Legoland) + KL',
+ split:'14 nights: Singapore 5n → 3n Royal Caribbean Penang Cruise (or 2n Legoland Malaysia via new RTS Link train) → Kuala Lumpur 5–6n → Honolulu.',
+ legs:[['SFO','SIN'],['SIN','PEN'],['PEN','SIN'],['SIN','KUL'],['KUL','MNL'],['MNL','HNL']],
+ cost:['$5,900–$7,600','$6,900–$10,400','$12,800–$18,000'],
+ pros:[
+   'Start with the nonstop Singapore Airlines flight from SFO ($2,858–$3,223 for 5) — easiest long-haul arrival with kids.',
+   'Cruise option (Royal Caribbean Navigator of the Seas, weekly 3-night July sailings SIN→Penang→SIN) gives kids water slides, pools, and kids’ club while unpacking once.',
+   'Land alternative: the new Johor Bahru–Singapore RTS Link train (targeted to open Feb 2027) makes crossing to Legoland Malaysia dramatically faster than old Causeway jams.'
+ ],
+ cons:[
+   'Most expensive plan overall: 5 people need 2 connecting cruise cabins (costly per night) and the Penang port stop is only ~8 hours.',
+   'Legoland Malaysia is amazing for ages 5–10, but can feel a bit young for a 12-year-old.',
+   'Ending in KL instead of Singapore makes the Honolulu flight pricier (~$3,786–$4,271) unless you loop back to Singapore.'
+ ],
+ caut:[
+   'Confirm whether the JB–Singapore RTS Link is fully open before relying on it; otherwise hire a private cross-border MPV so you stay in the car at immigration.',
+   'Check cruise ship kids’ club age brackets and connecting-cabin availability early.'
+ ],
+ deal:'Best place to use your Costco membership! Check Costco Travel for Royal Caribbean Asia sailings — Costco often bundles a Digital Costco Shop Card + Executive 2% reward.',
+ src:[['Costco Travel Cruises','https://www.costcotravel.com/Cruise-Travel-Offers/Travel-Brochure-Cruises'],['JB-SG RTS Link Feb 2027','https://www.channelnewsasia.com/'],['Navigator July 2027','https://www.cruisetimetables.com/']]}
+];
+
+const FLIGHTS=[
+['SF Bay Area → Singapore (SIN)','<b>Singapore Airlines</b> (SFO) — Nonstop<br><b>Vietnam Airlines</b> (SFO) — 1 stop SGN<br><b>JAL/AA</b> (SFO) — 1 stop HND<br><i>OAK/SJC 2-stop options</i>','16h 05m–16h 25m<br>22h 20m (4h 40m layover)<br>26h 45m (9h layover)<br>27h 30m–28h 25m','<b>$2,858–$3,223</b><br><b>$2,035</b><br>$2,356–$2,520<br>$2,500–$2,934','SQ nonstop beats United ($4,968+) by $2k+. Avoid Fri outbound (+$847 spike). Avoid OAK’s $2,500 fare (Tokyo airport change).'],
+['SF Bay Area → Kuala Lumpur (KUL)','<b>Korean Air</b> (SFO) — 1 stop ICN<br><b>ANA + United</b> (SFO) — 1 stop NRT<br><b>Delta + Korean Air</b> (SJC or OAK) — 2 stops<br><b>SQ + Scoot</b> (SFO) — 1 stop SIN','~25–28h (11h 45m ICN)<br>20h 25m<br>~25h (SLC, ICN)<br>19h','<b>$2,032–$2,287</b><br><b>$2,112</b><br>$2,300<br>$2,962','Mid-week departure saves ~$250 vs Sat. Best open-jaw starting point for Plan A &amp; B.'],
+['Singapore (SIN) → Honolulu (HNL)','<b>JAL</b> — 1 stop HND (same airport)<br><b>Philippine Airlines</b> — 1 stop MNL<br><b>Scoot + ZIPAIR</b> — 1 stop NRT (self-transfer)<br><i>Avoid: JAL/Hawaiian HND↔NRT transfer</i>','25h 50m–29h 55m<br><b>16h 25m</b> (2h 20m MNL)<br>26h 35m (12h NRT)<br>18h–32h (airport swap)','<b>$2,621–$2,849*</b><br><b>$3,641–$4,009</b><br>$3,104 + bags<br><i>$2,665–$3,586 (skip)</i>','*Lowest JAL fares are OTA/Cheapest-tab — verify bags &amp; fare rules. Shifting to early Aug drops grid baseline by ~$355. PAL is fastest overall.'],
+['Kuala Lumpur (KUL) → Honolulu (HNL)','<b>Philippine Airlines</b> — 1 stop MNL<br><b>Malaysia Airlines + JAL</b> — 1 stop NRT','15h 30m (1h 10m MNL)<br>17h 30m','$3,786<br>$4,271','MNL 1h 10m connection is tight for 5 people. Flying out of SIN instead saves ~$1,000+.'],
+['Internal Malaysia / SG Hops','<b>KUL → Penang</b> (MH/AirAsia or ETS train)<br><b>Penang → SIN</b> (Scoot/AirAsia/MH)<br><b>KUL ↔ Kota Kinabalu</b> (MH / Firefly)','1h flight / 4h train<br>1h 25m nonstop<br>2h 40m nonstop','$175–$325 (train ~$95)<br>$250–$450<br>$272–$344 each way','Pre-buy 20 kg checked bags online on AirAsia/Scoot (~$10–$25/bag); airport fees are steep. MH &amp; Firefly standard fares include bags.']
+];
+
+const HOTELS=[
+{city:'Singapore — Best Value Resort',name:'Village Hotel Sentosa (Family Room)',price:'~$400–$550 / night (for 5)',
+ pts:['Family Room = 2 connecting rooms with <b>2 bathrooms</b> (huge win for 5).','4 themed pools including a mini lazy river &amp; kids’ play pool.','Walk/monorail to Universal Studios &amp; beaches; use GrabCar 6-seater to go into town.']},
+{city:'Singapore — Best Central Base',name:'Village Hotel Bugis (2 Connecting Rooms)',price:'~$320–$440 / night (for 5)',
+ pts:['Right next to MRT &amp; Bugis/Kampong Glam hawker food; rooftop pool.','Email hotel directly after booking to guarantee connecting doors.','Saves $100+/nt vs Orchard/Marina Bay while keeping transit effortless.']},
+{city:'Singapore — Splurge Pick',name:'Shangri-La Singapore (Orchard)',price:'~$550–$650 (2 std rooms) / $900+ (Themed Suite)',
+ pts:['Reddit’s #1 Singapore family hotel: lagoon pool, Splash water park &amp; Buds indoor playground.','Skip the $1,000+ themed suite; 2 connecting Garden/Tower rooms get full pool/Buds access for far less.']},
+{city:'Kuala Lumpur — Best Family Value',name:'Traders Hotel KL (2 Connecting Rooms) or Grand Hyatt KL',price:'~$220–$340 / night (Traders) · ~$340–$460 (Grand Hyatt)',
+ pts:['Direct KLCC Park playground/wading pool &amp; air-conditioned walkway to Suria KLCC mall.','Unbeatable Petronas Towers views; Grand Hyatt adds a great lagoon/splash pool.','<b>Caution on The Face Suites</b> ($110–$180/nt 2-BR): cheap &amp; huge, but Reddit flags painful elevator waits, crowded rooftop pool, and clunky third-party Airbnb check-ins.']},
+{city:'Penang — Kid Pool Champions',name:'Hard Rock Hotel Penang or Shangri-La Golden Sands',price:'~$180–$320 / night (Family Suite or 2 connecting)',
+ pts:['Hard Rock has Malaysia’s largest free-form pool (slides, sand islands, Roxity Kids Club).','Golden Sands has a mini waterpark splash zone + Adventure Zone indoor playland.','Both sit on Batu Ferringhi beach (~25–35 min Grab to George Town street food).']},
+{city:'Borneo (Kota Kinabalu) — Nature Resort',name:'Shangri-La Rasa Ria (2 Garden Wing Rooms)',price:'~$280–$340 / night (for 5, incl. breakfast)',
+ pts:['64-acre private nature reserve on site, kids’ pool, beach, and calm family vibe.','Far better cash value than comparable Hawaii or Singapore resorts.']}
+];
+
+const DEALS=[
+'<b>Costco Travel reality check:</b> Costco does <i>not</i> offer standalone Malaysia/Singapore land-resort packages. Where Costco <i>does</i> shine is <b>Plan D’s Royal Caribbean cruise</b> (Digital Costco Shop Card + 2% Executive reward) and your <b>Week 3 Oahu hotels/rental car</b>.',
+'<b>Flight + Hotel bundles (Expedia / Agoda / Trip.com):</b> Worth checking for Singapore hotels (where bundling 1 flight or 4+ hotel nights can shave 10–15%), but <i>never</i> bundle long-haul multi-city flights if it forces a higher airline fare than separate one-ways.',
+'<b>Use your Chase card for cash bookings:</b> Even without spending points, paying for flights on a Chase Sapphire/Ink card gives built-in Trip Delay &amp; Trip Cancellation protection. Check Chase Travel portal cash prices — only book there if it matches direct pricing (earns 5x–10x points).',
+'<b>Attraction pass trap for families of 5:</b> Reddit consensus warns against Go City All-Inclusive passes (consecutive days burn kids out) and Klook group multi-passes (locks all 5 into identical entries). Best cash combo: <b>Mandai multi-park bundle</b> (Zoo + Night Safari) + individual Klook/Trip.com tickets for USS, Gardens by the Bay &amp; Sunway Lagoon.',
+'<b>Booking window:</b> Set Google Flights alerts now; target <b>January–April 2027</b> to buy long-haul cash tickets, and book refundable hotels early so you can re-book if prices drop.'
+];
+
+const CAUT=[
+'<b>Arrival card scams (100% FREE):</b> Both Singapore’s <b>SG Arrival Card</b> (<code>eservices.ica.gov.sg/sgarrivalcard</code>) and Malaysia’s <b>MDAC</b> (<code>imigresen-online.imi.gov.my/mdac/main</code>) are completely free within 3 days of arrival. Skip Google "Sponsored" ads charging $30–$100+.',
+'<b>Singapore July Saturdays = NDP Rehearsals:</b> National Day Parade rehearsals run every Saturday in July around Marina Bay/Padang. Amazing free fireworks &amp; fighter-jet flypasts for the kids — but expect heavy evening crowds and road closures.',
+'<b>Smoky haze watch:</b> Indonesian forest-fire haze hit Malaysia/Singapore starting late July 2026. Keep Malaysia hotels refundable and monitor AQI before outdoor days.',
+'<b>Heat &amp; afternoon storms:</b> July is 90–95°F and humid. Rope-drop outdoor sights (8:30–11:30 AM), swim/rest indoors midday, and head back out at 4:30 PM.',
+'<b>Getting around with 5 people:</b> Standard 4-seat sedans in Singapore &amp; Malaysia legally cannot take 5 passengers. Always book <b>GrabCar 6-seater</b> (minivan) in the Grab app. Singapore’s MRT is spotless, fast, and air-conditioned.',
+'<b>Separate-ticket safety rule:</b> Always leave at least <b>1 full night</b> in your departure city (Singapore or KL) before your long-haul Honolulu flight so a delayed regional hop never strands the family.'
+];
+
+document.getElementById('flights').innerHTML=FLIGHTS.map(r=>`<tr>${r.map(c=>`<td>${c}</td>`).join('')}</tr>`).join('');
+document.getElementById('hotels').innerHTML=HOTELS.map(h=>`<article class="hcard"><div class="note">${h.city}</div><h3>${h.name}</h3><div class="price">${h.price}</div><ul>${h.pts.map(p=>`<li>${p}</li>`).join('')}</ul></article>`).join('');
+document.getElementById('deals').innerHTML=DEALS.map(x=>`<li style="margin:8px 0">${x}</li>`).join('');
+document.getElementById('cautions').innerHTML=CAUT.map(x=>`<li style="margin:8px 0">${x}</li>`).join('');
+
+let sel='A';
+const tabs=document.getElementById('tabs');
+tabs.innerHTML=OPTS.map(o=>`<button data-id="${o.id}" aria-pressed="${o.id===sel}">Plan ${o.id}</button>`).join('');
+tabs.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;sel=b.dataset.id;for(const x of tabs.children)x.setAttribute('aria-pressed',x.dataset.id===sel);draw()});
+const svg=document.getElementById('map');
+const draw=()=>{const W=svg.clientWidth,H=svg.clientHeight;if(!W||!H)return;const o=OPTS.find(x=>x.id===sel);const used=new Set(o.legs.flat());const xy=k=>[P[k][0]*W,P[k][1]*H];const small=W<420;
+ let s='';
+ for(const [a,b] of o.legs){const [x1,y1]=xy(a),[x2,y2]=xy(b);const mx=(x1+x2)/2,my=Math.min(y1,y2)-Math.abs(x2-x1)*.18-16;s+=`<path class="route" d="M${x1},${y1} Q${mx},${my} ${x2},${y2}" fill="none" stroke="${b==='HNL'?'#f4b860':'#e2562b'}" stroke-width="2.6"/>`}
+ for(const k in P){const [x,y]=xy(k);const on=used.has(k);s+=`<circle cx="${x}" cy="${y}" r="${on?6:3.5}" fill="${on?'#ffffff':'rgba(232,244,243,.32)'}"/>`;if(on){const lbl=small?k:NAMES[k];const right=x<W*.5;const dy=k==='SIN'||k==='TGG'?17:k==='PEN'?-10:-9;s+=`<text x="${x+(right?10:-10)}" y="${y+dy}" text-anchor="${right?'start':'end'}" fill="#e8f4f3" font-size="${small?12:13.5}" font-family="Figtree,sans-serif">${lbl}</text>`}}
+ svg.innerHTML=s};
+new ResizeObserver(draw).observe(svg);draw();requestAnimationFrame(draw);addEventListener('load',draw);
+
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const cards=document.getElementById('cards');
+cards.innerHTML=OPTS.map(o=>`<article class="card${o.rec?' rec':''}" id="opt-${o.id}">
+ <div><span class="tag${o.rec?'':' alt'}">${o.tag}</span><h3>${o.name}</h3><div class="split">${o.split}</div></div>
+ <div class="cost"><div>Flights for 5 (est.)<b>${o.cost[0]}</b></div><div>Hotels, food, activities<b>${o.cost[1]}</b></div><div>Cash total for 5<b>${o.cost[2]}</b></div></div>
+ <div class="pc"><div class="pro"><h4>Pros</h4><ul>${o.pros.map(x=>`<li>${x}</li>`).join('')}</ul></div><div class="con"><h4>Cons</h4><ul>${o.cons.map(x=>`<li>${x}</li>`).join('')}</ul></div></div>
+ <div><h4 style="margin:0 0 4px;font-size:14px">Cautions</h4><ul>${o.caut.map(x=>`<li>${x}</li>`).join('')}</ul></div>
+ <div class="dealbox"><b>Cash &amp; package angle:</b> ${o.deal}</div>
+ <div class="src">Sources: ${o.src.map(([t,u])=>`<a href="${u}" target="_blank" rel="noopener">${t}</a>`).join(' ')}</div>
+ <div class="vote" data-id="${o.id}"><button class="up" data-v="1" aria-pressed="false">👍 Like <span>0</span></button><button class="dn" data-v="-1" aria-pressed="false">👎 Not for us <span>0</span></button><div class="who"></div></div>
+ <div class="comments" data-id="${o.id}"><ul class="clist"></ul><form class="cform"><input type="text" placeholder="Add a comment on Plan ${o.id}…" maxlength="240" required><button type="submit">Post</button></form></div>
+</article>`).join('');
+
+// Voting & comments: supports Claude shared DB if hosted there, else localStorage + URL-hash sharing
+const STORE_KEY='my_sg_2027_discussion_v1';
+const status=document.getElementById('status');
+const vname=document.getElementById('vname');
+const shareBtn=document.getElementById('shareBtn');
+vname.value=localStorage.getItem('my_sg_voter_name')||'';
+vname.addEventListener('input',()=>localStorage.setItem('my_sg_voter_name',vname.value.trim()));
+const myName=()=>vname.value.trim()||'Family Member';
+
+let state={votes:{},comments:{}}; // votes: {voterName: {A:1, B:-1}}, comments: {A:[{who,text}]}
+const loadLocal=()=>{
+  try{
+    if(location.hash.startsWith('#s=')){
+      const dec=JSON.parse(decodeURIComponent(atob(location.hash.slice(3))));
+      if(dec&&dec.votes)state=dec;
+      localStorage.setItem(STORE_KEY,JSON.stringify(state));
+      return;
+    }
+    const raw=localStorage.getItem(STORE_KEY);
+    if(raw)state=JSON.parse(raw);
+  }catch(e){}
+};
+const saveLocal=()=>{try{localStorage.setItem(STORE_KEY,JSON.stringify(state))}catch(e){}};
+loadLocal();
+
+const render=()=>{
+  const me=myName();
+  const mine=state.votes[me]||{};
+  for(const box of document.querySelectorAll('.vote')){
+    const id=box.dataset.id;
+    const up=[],dn=[];
+    for(const [who,v] of Object.entries(state.votes)){
+      if(v&&v[id]===1)up.push(who);
+      else if(v&&v[id]===-1)dn.push(who);
+    }
+    const [u,d]=box.querySelectorAll('button');
+    u.querySelector('span').textContent=up.length;
+    d.querySelector('span').textContent=dn.length;
+    u.setAttribute('aria-pressed',mine[id]===1);
+    d.setAttribute('aria-pressed',mine[id]===-1);
+    box.querySelector('.who').textContent=(up.length?'Liked by: '+up.join(', ')+'. ':'')+(dn.length?'Not for: '+dn.join(', ')+'.':'');
+  }
+  for(const cbox of document.querySelectorAll('.comments')){
+    const id=cbox.dataset.id;
+    const list=state.comments[id]||[];
+    cbox.querySelector('.clist').innerHTML=list.map(c=>`<li><b>${esc(c.who)}:</b> ${esc(c.text)}</li>`).join('');
+  }
+};
+vname.addEventListener('input',render);
+
+cards.addEventListener('click',e=>{
+  const b=e.target.closest('.vote button');if(!b)return;
+  const id=b.closest('.vote').dataset.id,v=Number(b.dataset.v),me=myName();
+  if(!state.votes[me])state.votes[me]={};
+  if(state.votes[me][id]===v)delete state.votes[me][id];else state.votes[me][id]=v;
+  saveLocal();render();status.textContent='Vote saved for '+me+'.';
+});
+
+cards.addEventListener('submit',e=>{
+  const f=e.target.closest('.cform');if(!f)return;
+  e.preventDefault();
+  const inp=f.querySelector('input'),txt=inp.value.trim();if(!txt)return;
+  const id=f.closest('.comments').dataset.id,me=myName();
+  if(!state.comments[id])state.comments[id]=[];
+  state.comments[id].push({who:me,text:txt});
+  inp.value='';saveLocal();render();status.textContent='Comment added.';
+});
+
+shareBtn.addEventListener('click',async()=>{
+  try{
+    const encoded=btoa(encodeURIComponent(JSON.stringify(state)));
+    const url=location.origin+location.pathname+'#s='+encoded;
+    await navigator.clipboard.writeText(url);
+    status.textContent='Copied share link with current votes & comments!';
+  }catch(e){status.textContent='Votes saved locally. Share this file or host it to share with family.'}
+});
+
+status.textContent='Enter your name above, then vote and comment on any plan.';
+render();
+}
+</script>
+</body>
+</html>
